@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ink Legacy Tattoo Studio | Arte Exclusiva</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./css/style.css" />
+    /
+  </head>
+  <body>
+    <main class="glass-card">
+      <button
+        class="theme-toggle"
+        onclick="toggleTheme()"
+        aria-label="Alternar Tema"
+      >
+        <i class="fas fa-sun"></i>
+      </button>
+
+      <header class="profile-section">
+        <div class="profile-img-container">
+          <img src="./image/perfil.jpeg" alt="Tatuador Ink Legacy" class="profile-img" />
+        </div>
+        <h1>Matheus Carmanini</h1>
+        <h2>Tattoo Studio</h2>
+        <p class="bio-text">
+          Especialistas em Realismo e Blackwork. Arte exclusiva em um ambiente
+          privado.
+        </p>
+      </header>
+
+      <div class="status-badge">Agenda Aberta 2026</div>
+
+      <nav class="action-grid">
+        <a
+          href="https://wa.me/5551981029643"
+          class="btn-action"
+          aria-label="Solicitar Orçamento"
+          ><i class="fab fa-whatsapp"></i> <span>Orçamento</span></a
+        >
+        <a href="#contact" class="btn-action" aria-label="Ver Localização"
+          ><i class="fas fa-calendar-alt"></i> <span>Agendar</span></a
+        >
+      </nav>
+
+      <section>
+        <div class="section-header"><h3>Estilos</h3></div>
+        <div class="carousel-container">
+          <div class="carousel-track-manual" id="servicesTrack">
+            <article class="service-card">
+              <img
+                src="./image/tatto-1.jpeg"
+                alt="Tatuagem Realista"
+              />
+              <div class="service-info">
+                <h4>Realismo</h4>
+                <span>P&B / Colorido</span>
+              </div>
+            </article>
+            <article class="service-card">
+              <img
+                src="./image/tatto-2.jpeg"
+                alt="Tatuagem Old School"
+              />
+              <div class="service-info">
+                <h4>Old School</h4>
+                <span>Tradicional</span>
+              </div>
+            </article>
+            <article class="service-card">
+              <img
+                src="./image/tatto-3.jpeg"
+                alt="Tatuagem Fineline"
+              />
+              <div class="service-info">
+                <h4>Fineline</h4>
+                <span>Traços Finos</span>
+              </div>
+            </article>
+            <article class="service-card">
+              <img
+                src="./image/tatto-4.jpeg"
+                alt="Aplicação de Piercing"
+              />
+              <div class="service-info">
+                <h4>Piercing</h4>
+                <span>Joias Titânio</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <img
+                src="./image/tatto-5.jpeg"
+                alt="Aplicação de Piercing"
+              />
+              <div class="service-info">
+                <h4>Piercing</h4>
+                <span>Joias Titânio</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <img
+                src="./image/tatto-6.jpeg"
+                alt="Aplicação de Piercing"
+              />
+              <div class="service-info">
+                <h4>Piercing</h4>
+                <span>Joias Titânio</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <img
+                src="./image/tatto-7.jpeg"
+                alt="Aplicação de Piercing"
+              />
+              <div class="service-info">
+                <h4>Piercing</h4>
+                <span>Joias Titânio</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <img
+                src="./image/tatto-8.jpeg"
+                alt="Aplicação de Piercing"
+              />
+              <div class="service-info">
+                <h4>Piercing</h4>
+                <span>Joias Titânio</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="artist-card">
+        <img src="./image/perfil.jpeg" alt="Foto do Tatuador" class="artist-img-small" />
+        <div class="artist-info">
+          <h4>O Artista</h4>
+          <p>
+            Traços precisos e biossegurança. Transformando sua ideia em arte
+            eterna na pele.
+          </p>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="section-header"><h3>Orçamento</h3></div>
+        <div class="schedule-form">
+          <div class="form-group" style="margin-bottom: 15px">
+            <label class="form-label">Seu Nome</label>
+            <input
+              type="text"
+              id="clientName"
+              class="form-input"
+              placeholder="Digite seu nome..."
+            />
+          </div>
+
+          <div
+            style="
+              display: grid;
+              grid-template-columns: 1fr 1fr;
+              gap: 10px;
+              margin-bottom: 15px;
+            "
+          >
+            <div>
+              <label class="form-label">Estilo</label>
+              <select id="styleSelect" class="form-select">
+                <option value="" disabled selected>Selecionar</option>
+                <option value="Realismo">Realismo</option>
+                <option value="Old School">Old School</option>
+                <option value="Fineline">Fineline</option>
+                <option value="Blackwork">Blackwork</option>
+              </select>
+            </div>
+            <div>
+              <label class="form-label">Tamanho (cm)</label>
+              <input
+                type="text"
+                id="sizeInput"
+                class="form-input"
+                placeholder="Ex: 15cm"
+              />
+            </div>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 15px">
+            <label class="form-label">Local do Corpo</label>
+            <input
+              type="text"
+              id="bodyPartInput"
+              class="form-input"
+              placeholder="Ex: Antebraço"
+            />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Descreva sua ideia</label>
+            <textarea
+              id="ideaInput"
+              class="form-input"
+              placeholder="Detalhes da arte..."
+            ></textarea>
+          </div>
+
+          <button onclick="agendarTattoo()" class="btn-schedule">
+            Solicitar Orçamento <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+      </section>
+
+      <div class="section-header"><h3>Feedbacks</h3></div>
+      <div class="carousel-wrapper">
+        <div class="carousel-track-feedback">
+          <div class="feedback-card">
+            <div class="stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i>
+            </div>
+            <p class="feedback-text">
+              "Traço impecável, cicatrizou super bem. Voltarei para fechar o
+              braço!"
+            </p>
+            <span
+              style="
+                font-size: 0.65rem;
+                color: var(--p-copper);
+                font-weight: 700;
+              "
+              >- Ana P.</span
+            >
+          </div>
+          <div class="feedback-card">
+            <div class="stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i>
+            </div>
+            <p class="feedback-text">
+              "Ambiente muito limpo e profissional. O artista captou exatamente
+              o que eu queria."
+            </p>
+            <span
+              style="
+                font-size: 0.65rem;
+                color: var(--p-copper);
+                font-weight: 700;
+              "
+              >- Carlos D.</span
+            >
+          </div>
+          <div class="feedback-card">
+            <div class="stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i>
+            </div>
+            <p class="feedback-text">
+              "Melhor studio da cidade. A arte exclusiva ficou animal."
+            </p>
+            <span
+              style="
+                font-size: 0.65rem;
+                color: var(--p-copper);
+                font-weight: 700;
+              "
+              >- Marcos S.</span
+            >
+          </div>
+        </div>
+      </div>
+
+      <a href="#contact" class="cta-final">
+        <h2>Arte Exclusiva</h2>
+        <p>Tire sua ideia do papel hoje.</p>
+        <div class="cta-btn-inner">Agendar Agora</div>
+      </a>
+
+      <footer class="footer">
+        <div class="footer-icons">
+          <a href="#" aria-label="Instagram"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="#" aria-label="Pinterest"
+            ><i class="fab fa-pinterest"></i
+          ></a>
+        </div>
+        <p>© 2026 Ink Legacy Studio.</p>
+      </footer>
+    </main>
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>
